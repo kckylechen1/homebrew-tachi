@@ -1,11 +1,11 @@
 class Tachi < Formula
   desc "Local-first memory + Hub for AI agents (MCP server)"
   homepage "https://github.com/kckylechen1/tachi"
-  version "2.1.0"
+  version "2.2.0"
   on_macos do
     on_arm do
-      url "https://github.com/kckylechen1/homebrew-tachi/releases/download/tachi-2.1.0/tachi-v2.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6a3ed33718e46ff96ba9aeb9759d53d68ca78ceb085e573bfc02b8b4b4476b72"
+      url "https://github.com/kckylechen1/homebrew-tachi/releases/download/tachi-2.2.0/tachi-v2.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "18a8499253a352511247374f60038745d6af3f95ce5b475aab3f8e280f2bbd74"
     end
     on_intel do
       odie "Tachi public binaries are arm64-only for now; see https://github.com/kckylechen1/homebrew-tachi"
